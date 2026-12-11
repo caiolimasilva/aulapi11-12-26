@@ -6,7 +6,8 @@
 > **Repositório oficial:** https://github.com/Lucas-silvasoares/MeuPacote  
 > **Quadro Kanban:** https://trello.com/b/JyFCjJ40  
 > **Estágio atual:** Ideação / Levantamento de requisitos  
-> **Foco de apoio do docente:** Preparar toda a base de Back-End/Banco hoje para o squad aproveitar ao máximo o intensivão de **React Native + Expo** na semana que vem (`15/12` a `22/12`).
+> **Foco de apoio do docente:** Estruturar a documentação, banco PostgreSQL e contrato da API REST usando os conteúdos já vistos até hoje.  
+> **Guia passo a passo:** [`CHECKLIST.md`](./CHECKLIST.md) | **Templates prontos:** [`templates/`](./templates/)
 
 ---
 

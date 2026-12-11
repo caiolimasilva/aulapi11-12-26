@@ -6,7 +6,8 @@
 > **Repositório oficial:** https://github.com/deivisonfassis/projetorota  
 > **Quadro Kanban:** https://trello.com/b/tO71CnOc/scrun-startup-oniby  
 > **Estágio atual:** Ideação / Levantamento de requisitos  
-> **Foco de apoio do docente:** Destravar a modelagem e estrutura base antes da implementação nas tecnologias.
+> **Foco de apoio do docente:** Destravar a modelagem e estrutura base antes da implementação nas tecnologias.  
+> **Guia passo a passo:** [`CHECKLIST.md`](./CHECKLIST.md) | **Templates prontos:** [`templates/`](./templates/)
 
 ---
 

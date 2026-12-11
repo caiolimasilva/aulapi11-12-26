@@ -1,0 +1,42 @@
+-- Template de Modelagem Física (MySQL) — Projeto Rota
+-- Salve no repositório oficial como: docs/schema.sql
+
+CREATE DATABASE IF NOT EXISTS projeto_rota;
+USE projeto_rota;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(120) NOT NULL,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  senha_hash VARCHAR(255) NOT NULL,
+  criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS linhas (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  codigo VARCHAR(20) NOT NULL UNIQUE,
+  nome VARCHAR(120) NOT NULL,
+  origem VARCHAR(120) NOT NULL,
+  destino VARCHAR(120) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS paradas (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  linha_id INT NOT NULL,
+  nome VARCHAR(150) NOT NULL,
+  latitude DECIMAL(9, 6) NOT NULL,
+  longitude DECIMAL(9, 6) NOT NULL,
+  ordem INT NOT NULL,
+  CONSTRAINT fk_parada_linha FOREIGN KEY (linha_id) REFERENCES linhas(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS alertas (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  usuario_id INT NOT NULL,
+  parada_id INT NOT NULL,
+  raio_metros INT NOT NULL DEFAULT 300,
+  ativo BOOLEAN NOT NULL DEFAULT TRUE,
+  criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_alerta_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE,
+  CONSTRAINT fk_alerta_parada FOREIGN KEY (parada_id) REFERENCES paradas(id) ON DELETE CASCADE
+);

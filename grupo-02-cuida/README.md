@@ -6,7 +6,8 @@
 > **Repositório oficial:** https://github.com/StartupCuida  
 > **Quadro Kanban:** https://trello.com/b/QXPZ6G34/scrum-roseira-hestyx  
 > **Estágio atual:** MVP funcional pronto para testes e refinamentos  
-> **Foco de apoio do docente:** Ajudar na lógica por trás da integração entre linguagens (JS ↔ Python ↔ MySQL).
+> **Foco de apoio do docente:** Ajudar na lógica por trás da integração entre linguagens (JS ↔ Python ↔ MySQL).  
+> **Guia passo a passo:** [`CHECKLIST.md`](./CHECKLIST.md) | **Templates prontos:** [`templates/`](./templates/)
 
 ---
 
