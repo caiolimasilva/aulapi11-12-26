@@ -23,6 +23,6 @@
 - [ ] Subir o esqueleto inicial do Express (`/backend`) com `GET /health` retornando `{ "status": "ok" }`
 - [ ] Configurar `.gitignore` (ignorando `.env`, `node_modules/`) e `.env.example` (usando `templates/.env.example`)
 
-## 5. GitHub & Trello
-- [ ] Fazer commit e push da documentação + esqueleto Express para o repositório oficial
-- [ ] Atualizar os cards no Trello
+## 5. Entrega no GitHub & Trello
+- [ ] **Entrega Obrigatória para Pontuação:** Fazer commit e `git push` de **tudo** (documentação, `schema.sql`, `contrato-api.md` e esqueleto Express) para o repositório declarado no Forms (https://github.com/Lucas-silvasoares/MeuPacote) até o fim da aula para verificação e pontuação do docente
+- [ ] Atualizar os cards no Trello (https://trello.com/b/JyFCjJ40)

@@ -24,6 +24,7 @@
 - [ ] Garantir que erros do Python não exibem `traceback`/stack trace na resposta ao Front-End
 - [ ] Preencher `templates/checklist-regressao-template.md` (salvar em `docs/teste-regressao.md`) validando a Landing Page após as mudanças
 
-## 5. Pull Request & Kanban
+## 5. Pull Request, Entrega & Kanban
 - [ ] Abrir Pull Request com commits semânticos (`refactor:`, `fix:`, `docs:`)
-- [ ] Atualizar cards concluídos no Trello
+- [ ] **Entrega Obrigatória para Pontuação:** Garantir que **tudo** esteja commitado e enviado (`git push` / merge) no repositório declarado no Forms (https://github.com/StartupCuida) até o fim da aula para verificação e pontuação do docente
+- [ ] Atualizar cards concluídos no Trello (https://trello.com/b/QXPZ6G34/scrum-roseira-hestyx)

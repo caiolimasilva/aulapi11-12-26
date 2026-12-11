@@ -6,6 +6,10 @@
 ---
 
 ## Roteiro de Condução (3h)
+
+> [!IMPORTANT]
+> **Regra de Entrega e Pontuação:** Todos os entregáveis de hoje devem ser **commitados e enviados (`git push`) exclusivamente para o repositório oficial no GitHub que cada grupo declarou no Google Forms** até o fim da aula, para que o docente possa verificar e pontuar. Trabalhos apenas locais ou fora do repositório oficial não serão contabilizados.
+
 - **00–15 min:** Alinhamento geral e entrega dos checklists específicos por grupo.
 - **15–150 min:** Execução prática em squad no VS Code, GitHub e Trello (com apoio do docente nos bloqueios técnicos).
 - **150–180 min:** Checkpoint de entrega (cada grupo mostra o repositório atualizado + quadro Kanban + evidências do dia).

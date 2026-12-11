@@ -21,7 +21,8 @@
 - [ ] Completar `templates/schema-mysql-template.sql` com todas as colunas, tipos, `PRIMARY KEY` e `FOREIGN KEY`
 - [ ] Testar ou revisar a sintaxe SQL das 4 tabelas (`usuarios`, `linhas`, `paradas`, `alertas`)
 
-## 5. Higiene de Repositório & Kanban (UC12)
+## 5. Higiene de Repositório, Entrega & Kanban (UC12)
 - [ ] Criar/atualizar `README.md` na raiz do repositório com descrição, integrantes e stack
 - [ ] Conferir `.gitignore` (ignorando `.env`, `node_modules/`, `target/`) e subir `.env.example` (usando `templates/.env.example`)
-- [ ] Fazer commits claros e atualizar os cards no Trello
+- [ ] **Entrega Obrigatória para Pontuação:** Fazer commit e `git push` de **tudo** para o repositório declarado no Forms (https://github.com/deivisonfassis/projetorota) até o fim da aula para verificação e pontuação do docente
+- [ ] Atualizar os cards no Trello (https://trello.com/b/tO71CnOc/scrun-startup-oniby)
